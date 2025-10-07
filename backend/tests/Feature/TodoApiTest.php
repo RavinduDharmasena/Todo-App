@@ -52,15 +52,4 @@ class TodoApiTest extends TestCase
             ->assertStatus(422)
             ->assertJsonValidationErrors(['is_completed']);
     }
-
-    // public function test_it_lists_todos(): void
-    // {
-    //     Todo::factory()->create(['title' => 'Buy milk']);
-    //     // Todo::factory()->create(['title' => 'Walk dog']);
-
-    //     $this->getJson('/api/todo')
-    //         ->assertOk()
-    //         ->assertJsonFragment(['title' => 'Buy milk']);
-    //         // ->assertJsonFragment(['title' => 'Walk dog']);
-    // }
 }
